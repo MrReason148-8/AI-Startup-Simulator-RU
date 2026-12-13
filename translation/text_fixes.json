@@ -1,0 +1,21 @@
+[
+  ["CAMPUS_RACK_QUEST_PREPARE", "разверните Kyle и", "разверните Кайла и"],
+  ["CAMPUS_RACK_QUEST_INSTALL", "пока Kyle заберёт", "пока Кайл заберёт"],
+  ["CAMPUS_RACK_QUEST_RETURN", "пока Kyle, установивший", "пока Кайл, установивший"],
+  ["KYLE_PRODUCT_NAME", "Kyle", "Кайл"],
+  ["KYLE_STATION_LIFTED", "Kyle всё ещё", "Кайл всё ещё"],
+  ["KYLE_STATION_LIFTED", "упаковать Kyle", "упаковать Кайла"],
+  ["KYLE_SITE_WORK_TITLE", "Что делает Kyle", "Что делает Кайл"],
+  ["KYLE_SITE_WORK_CAMPUS", "Kyle устанавливает", "Кайл устанавливает"],
+  ["KYLE_SITE_WORK_NEEDS", "на каждого Kyle", "на каждого Кайла"],
+  ["KYLE_SITE_WORK_NEEDS", "Kyle работает", "Кайл работает"],
+  ["KYLE_SITE_WORK_MOVE", "на самом Kyle", "на самом Кайле"],
+  ["KYLE_SITE_WORK_MOVE", "Kyle складывается", "Кайл складывается"],
+  ["KYLE_RESEARCH_UNLOCK_FORMAT", "робота Kyle", "робота Кайла"],
+  ["KYLE_DOCK_DESC", "робота Kyle", "робота Кайла"],
+  ["KYLE_SITE_ORDER", "Заказать Kyle", "Заказать Кайла"],
+  ["KYLE_SITE_LINK", "Изучить Kyle", "Изучить Кайла"],
+  ["KYLE_SITE_PAD_RETURN", "Kyle возвращается", "Кайл возвращается"],
+  ["KYLE_SITE_SET_DESCRIPTION", "робота Kyle", "робота Кайла"],
+  ["KYLE_PLACE_LIMIT", "лимит Kyle", "лимит Кайла"]
+]
